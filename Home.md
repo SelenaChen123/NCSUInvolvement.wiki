@@ -1,3 +1,5 @@
+# PackHacks 2021: NCSU Involvement
+
 [![First frame of NCSU Involvement video](https://github.com/SelenaChen123/NCSUInvolvement/blob/e70f8dc0b906f97b44ed0ef39a81039ea48ded58/public/video.PNG)](https://www.youtube.com/watch?v=EQrhKa_nlVs)
 
 # Inspiration
